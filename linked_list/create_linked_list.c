@@ -17,5 +17,5 @@ int main()
     end->data=25;
     head->link=end;
      
-    printf("The sum of bothe the nodes is %d\n", head->data+head->link->data);
+    printf("The sum of bothe the nodes  is %d\n", head->data+head->link->data);
 }
